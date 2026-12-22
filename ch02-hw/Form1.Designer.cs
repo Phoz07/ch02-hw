@@ -88,6 +88,7 @@
             // 
             // meterTextBox
             // 
+            meterTextBox.Enabled = false;
             meterTextBox.Location = new Point(208, 117);
             meterTextBox.Name = "meterTextBox";
             meterTextBox.Size = new Size(100, 23);
@@ -132,6 +133,7 @@
             // 
             // areaTextBox
             // 
+            areaTextBox.Enabled = false;
             areaTextBox.Location = new Point(582, 117);
             areaTextBox.Name = "areaTextBox";
             areaTextBox.Size = new Size(100, 23);
@@ -156,11 +158,14 @@
             // 
             // counterTextBox
             // 
+            counterTextBox.Enabled = false;
             counterTextBox.Location = new Point(918, 85);
             counterTextBox.Name = "counterTextBox";
             counterTextBox.Size = new Size(56, 23);
             counterTextBox.TabIndex = 12;
             counterTextBox.Text = "0";
+            counterTextBox.TextAlign = HorizontalAlignment.Center;
+            counterTextBox.TextChanged += counterTextBox_TextChanged;
             // 
             // pictureBox1
             // 

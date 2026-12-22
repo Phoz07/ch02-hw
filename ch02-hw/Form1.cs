@@ -44,5 +44,10 @@ namespace ch02_hw
         {
 
         }
+
+        private void counterTextBox_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

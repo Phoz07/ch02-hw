@@ -31,6 +31,7 @@ namespace ch02_hw
             }
             else
             {
+                areaTextBox.Text = 0.ToString();
                 MessageBox.Show("The radius value must between 1 and 100.");
             }
         }

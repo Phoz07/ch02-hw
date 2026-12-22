@@ -183,9 +183,9 @@
             myLabel.Font = new Font("Arial Narrow", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             myLabel.Location = new Point(490, 566);
             myLabel.Name = "myLabel";
-            myLabel.Size = new Size(161, 40);
+            myLabel.Size = new Size(347, 60);
             myLabel.TabIndex = 14;
-            myLabel.Text = "Name: Sakditad Pinkaew\r\nStudent ID: 67070174";
+            myLabel.Text = "Name: Sakditad Pinkaew\r\nStudent ID: 67070174\r\nGithub Repository: https://github.com/Phoz07/ch02-hw";
             // 
             // label1
             // 
